@@ -1,0 +1,41 @@
+{
+  "U0DEMOADMIN": {
+    "name": "Sam",
+    "dir": "sam",
+    "role": "admin"
+  },
+  "U0DEMOAVERY": {
+    "name": "Avery",
+    "dir": "avery",
+    "gmail": "avery@pinecrest.example",
+    "drive_folder_id": "REPLACE_WITH_DRIVE_FOLDER_ID",
+    "meeting_link": "https://pinecrest.example/meet/avery",
+    "templates": {
+      "comprehensive": {
+        "greeting_style": "Hello,",
+        "signature": "Best regards,\n\nAvery Stone\nPinecrest Software\n(253) 555-0136\navery@pinecrest.example"
+      },
+      "discovery": {
+        "greeting_style": "Hello,",
+        "signature": "Best regards,\n\nAvery Stone\nPinecrest Software"
+      }
+    }
+  },
+  "U0DEMOJORDAN": {
+    "name": "Jordan",
+    "dir": "jordan",
+    "gmail": "jordan@pinecrest.example",
+    "drive_folder_id": "REPLACE_WITH_DRIVE_FOLDER_ID",
+    "templates": {
+      "local": {
+        "greeting_style": "Hey,",
+        "signature": "Thanks,\n\nJordan Reyes\nPinecrest Software"
+      },
+      "quick-note": {
+        "static_subject": "quick question",
+        "static_body": "Hi {first_name},\n\nI live over in Tacoma and I am asking a few local owners one thing: how do you keep track of which crew is on which job each morning?\n\nA one-line answer is plenty. Thanks for reading.",
+        "signature": "Jordan Reyes\nPinecrest Software"
+      }
+    }
+  }
+}
